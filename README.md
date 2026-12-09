@@ -26,7 +26,7 @@ Deployed a medium-interaction SSH honeypot (Cowrie) using Docker to capture atta
 ![Main Dashboard](screenshots/dashboard_main.png)
 
 ### Power BI Data Model (Star Schema)
-![Data Model](screenshots/data_model.png)
+![Data Model](screenshots/Data_model.png)
 
 ### Global Attack Map
 ![Attack Map](screenshots/attack_map.png)
